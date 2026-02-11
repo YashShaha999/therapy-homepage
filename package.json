@@ -1,5 +1,5 @@
 {
-  "homepage": " https://YashShaha999.github.io/therapy-homepage",
+  "homepage": "https://YashShaha999.github.io/therapy-homepage",
   "name": "therapy-homepage",
   "private": true,
   "version": "0.0.0",
@@ -13,6 +13,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "gh-pages": "^6.3.0",
     "lucide-react": "^0.563.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
